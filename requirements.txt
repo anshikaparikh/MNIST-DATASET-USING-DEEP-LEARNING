@@ -1,0 +1,9 @@
+numpy
+pandas
+tensorflow>=2.6
+keras
+streamlit
+streamlit-drawable-canvas
+Pillow
+matplotlib
+opencv-python

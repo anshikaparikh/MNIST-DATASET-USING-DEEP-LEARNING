@@ -1,0 +1,14 @@
+.env
+pycache/
+*.pyc
+*.pyo
+*.h5
+models/
+.streamlit/
+venv/
+env/
+ENV/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
